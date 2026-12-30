@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text"  onkeyup="updateCount(this)">
+    <p>Total Characters <span id="countDisp"></span></p>
+    <script>
+        function updateCount(inputElem) {
+                 let charCount = inputElem.value.length;
+                 document.getElementById("countDisp").innerText = charCount ;
+        }
+    </script>
+</body>
+</html>
